@@ -19,3 +19,4 @@ cd Mail-armor
 pip install flask flask-cors dnspython filetype requests
 python app.py
 ```
+---
